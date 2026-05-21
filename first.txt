@@ -3,3 +3,4 @@ Udemyで学習中です。
 -Git add
 -Gid commit
 -Gid remove
+-Gid status
