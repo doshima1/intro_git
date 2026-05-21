@@ -4,3 +4,4 @@ Udemyで学習中です。
 -Gid commit
 -Gid remove
 -Gid status
+-Gid diff
